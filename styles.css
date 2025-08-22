@@ -1,0 +1,574 @@
+:root {
+   --primary: #00b4d8;
+  --primary-dark: #0077b6;
+  --secondary: #3B82F6;
+  --dark: #121212;
+  --dark-30: rgba(30, 30, 30, 0.7);
+  --dark-90: rgba(30, 30, 30, 0.9);
+  --light: #f8f9fa;
+  --border-light: rgba(255, 255, 255, 0.1);
+  --border-dark: rgba(255, 255, 255, 0.05);
+  
+  /* Animation */
+  --float-distance: -10px;
+  --float-duration: 3s;
+  --fade-duration: 0.6s;
+}
+    .loading-page {
+       position: fixed; 
+       top: 0; 
+       left: 0; width: 100vw; 
+       height: 100vh; 
+       background: #000; 
+       display: flex; 
+       justify-content: center; 
+       align-items: center; 
+       z-index: 9999;
+      
+    }
+      .wave {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+    
+    .wave span {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #3498db;
+        margin: 0 3px;
+        animation: wave 1.2s infinite ease-in-out;
+    }
+    
+    .wave span:nth-child(1) { animation-delay: 0s; }
+    .wave span:nth-child(2) { animation-delay: 0.1s; }
+    .wave span:nth-child(3) { animation-delay: 0.2s; }
+    .wave span:nth-child(4) { animation-delay: 0.3s; }
+    .wave span:nth-child(5) { animation-delay: 0.4s; }
+    
+    @keyframes wave {
+        0%, 60%, 100% { transform: translateY(0); }
+        30% { transform: translateY(-15px); }
+    }
+
+/* Base Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--dark);
+  color: var(--light);
+  overflow-x: hidden;
+}
+.top-1{
+    top:0rem
+}
+
+/* ======================
+   Components
+   ====================== */
+
+/* Navigation */
+.navbar {
+  background-color: rgba(18, 18, 18, 0.9);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+
+}
+
+.nav-link {
+  color: var(--light);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.custom-nav-color {
+  color: #3498db;
+}
+
+.custom-nav-color:hover {
+  color: #2980b9;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.btn-outline-primary {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary);
+  color: var(--dark);
+}
+
+/* Section Titles */
+.section-title {
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  width: 60%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), transparent);
+  bottom: -10px;
+  left: 0;
+}
+
+/* Cards */
+.service-card,
+.feature-box {
+  background: var(--dark-30);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+}
+
+.service-card:hover,
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 180, 216, 0.2);
+  border-color: var(--primary);
+}
+
+.service-icon,
+.feature-icon {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.service-icon {
+  font-size: 3rem;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+}
+
+/* Hero Section */
+.hero {
+  background: 
+    linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(0,40,60,0.8) 100%),
+    url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80') center/cover;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Contact Form */
+.contact-form :is(input, textarea, select) {
+  background-color: var(--dark-30);
+  border: 1px solid var(--border-light);
+  color: var(--light);
+}
+
+.contact-form :is(input, textarea, select):focus {
+  background-color: var(--dark-90);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.25rem rgba(0, 180, 216, 0.25);
+}
+
+/* Social Icons */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--dark-30);
+  border-radius: 50%;
+  color: var(--light);
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+.social-icon:hover {
+  background-color: var(--primary);
+  color: var(--dark);
+  transform: translateY(-3px);
+}
+
+/* Progress Bars */
+.progress {
+  height: 10px;
+  background-color: var(--border-light);
+}
+
+.progress-bar {
+  background-color: var(--primary);
+}
+
+/* Utility Classes */
+.bg-dark-custom {
+  background-color: var(--dark);
+}
+
+.text-primary-custom {
+  color: var(--primary);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ======================
+   Animations
+   ====================== */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(var(--float-distance)); }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 180, 216, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(0, 180, 216, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 180, 216, 0); }
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeInUp var(--fade-duration) ease-out forwards;
+}
+
+.fade-in-down {
+  animation: fadeInDown var(--fade-duration) ease-out forwards;
+}
+
+.float {
+  animation: float var(--float-duration) ease-in-out infinite;
+}
+
+.float-lg {
+  --float-distance: -15px;
+}
+
+.float-sm {
+  --float-distance: -8px;
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+.spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+/* Delay Classes */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* ======================
+   Mobile Styles
+   ====================== */
+@media (max-width: 767px) {
+  #mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(18, 18, 18, 0.98);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    z-index: 1000;
+  }
+
+  #mobile-menu:not(.hidden) {
+    max-height: 500px;
+  }
+
+  .mobile-nav-link {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: var(--light);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .mobile-swipe-area {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .swipe-button {
+    padding: 12px 24px;
+    background-color: var(--secondary);
+    color: white;
+    border: none;
+    border-radius: 50px;
+  }
+}
+
+/* ======================
+   Portfolio Specific
+   ====================== */
+.portfolio-item-inner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item-inner:hover .portfolio-overlay {
+  transform: translateY(0);
+}
+
+.view-project {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: var(--primary);
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.company-logo-btn {
+  transition: transform 0.3s ease;
+}
+
+.company-logo-btn:hover {
+  transform: scale(1.05);
+}
+
+.company-logo-btn.active {
+  border: 2px solid var(--primary);
+}
+  @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        .animate-slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        .animate-slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        .animate-delay-200 {
+            animation-delay: 0.2s;
+        }
+        .animate-delay-400 {
+            animation-delay: 0.4s;
+        }
+        .animate-delay-600 {
+            animation-delay: 0.6s;
+        }
+        
+        /* Mobile Fixes */
+        @media (max-width: 768px) {
+            .animate-slide-in-left,
+            .animate-slide-in-right {
+                animation: fadeInUp 0.8s ease-out;
+            }
+            
+            .animate-float {
+                animation: none;
+            }
+            
+            #loading-page img {
+                width: 80px !important;
+            }
+            
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            h1 {
+                font-size: 2rem !important;
+                line-height: 1.2;
+            }
+            
+            .flex-col.sm\:flex-row {
+                gap: 1rem;
+            }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        .animate-slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        .animate-slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        .animate-delay-200 {
+            animation-delay: 0.2s;
+        }
+        .animate-delay-400 {
+            animation-delay: 0.4s;
+        }
+        .animate-delay-600 {
+            animation-delay: 0.6s;
+        }

@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio - WEBSO</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+       <script src="form-submission.js"></script>
+    <link rel="icon" href="images/webso logo COLOR SVG (1).svg" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: {
+                    colors: {
+                        primary: '#1799d5', 
+                        secondary: '#1799d5', 
+                        accent: '#1799d5', 
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-black text-white-600">
+    <header class="sticky top-0 z-50 bg-black shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center">
+            <img src="images/webso logo offcl.svg" alt="WEBSO Logo" class="h-11 w-auto me-3">
+            </div>
+            <button id="menu-toggle" class="md:hidden text-white p-4">
+                  ☰
+               </button>
+                    
+           <nav class="hidden md:flex space-x-9">
+            <a href="index.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Home</a>
+            <a href="index.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">About</a>
+            <a href="index.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Services</a>
+            <a href="portfolio.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Portfolio</a>
+            <a href="index.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Why Us</a>
+            <a href="#contact" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Contact</a>
+            
+        </nav>
+    </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-gray-900 w-full transition-all duration-300 ease-in-out">
+            <div class="flex flex-col px-4 py-2">
+                <a href="index.html" class="text-white hover:text-secondary py-3 transition duration-300 border-b border-gray-700">Home</a>
+                <a href="index.html" class="text-white hover:text-secondary py-3 transition duration-300 border-b border-gray-700">About</a>
+                <a href="index.html" class="text-white hover:text-secondary py-3 transition duration-300 border-b border-gray-700">Services</a>
+                <a href="portfolio.html" class="text-white hover:text-secondary py-3 transition duration-300 border-b border-gray-700">Portfolio</a>
+                <a href="index.html" class="text-white hover:text-secondary py-3 transition duration-300 border-b border-gray-700">Why Us</a>
+                <a href="#contact" class="text-white hover:text-secondary py-3 transition duration-300">Contact</a>
+            </div>
+        </div>
+    </header>
+    
+<section id="portfolio" class="py-16 bg-black">
+    <div class="container mx-auto px-4">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">
+                Our <span class="text-primary">Portfolio</span>
+            </h1>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+                Discover our creative work and successful projects
+            </p>
+        </div>       
+        <!-- Filter Buttons -->
+        <div class="flex justify-center mb-12">
+            <div class="flex flex-wrap gap-3">
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-primary text-white" data-filter="all">
+                    All Works
+                </button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-white" data-filter="design">
+                    Designs
+                </button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-white" data-filter="erp">
+                    Logos
+                </button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-white" data-filter="consulting">
+                    Brochures
+                </button>
+            </div>
+        </div>   
+        <!-- Portfolio Grid -->
+        <div class="portfolio-item design" data-category="design">
+            <div class="columns-1 md:columns-2 lg:columns-3 xl:columns-4 gap-6 space-y-6">
+                <div class="break-inside-avoid mb-6">
+                    <div class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-gray-800 to-gray-900 shadow-2xl hover:shadow-primary/20 transition-all duration-500 transform hover:scale-[1.02]">
+                        <img src="images/1.jpg" alt="Creative Design" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500">
+                            <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                <h3 class="text-white font-bold text-xl mb-2">Social Media Design</h3>
+                                <p class="text-gray-300 text-sm mb-4">Modern poster design with vibrant colors and engaging typography</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="bg-primary/20 text-primary px-3 py-1 rounded-full text-xs font-semibold">Design</span>
+                                    <button class="bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm hover:bg-white/30 transition-colors">
+                                        <i class="fas fa-expand-alt mr-2"></i>View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    <div class="group relative aspect-[4/4] overflow-hidden  rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/2.jpg" alt="Design Poster 2" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/3.jpg" alt="Design Poster 2" 
+           class="mx-auto max-h-auto  object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/4.jpg" alt="Design Poster 2" 
+           class="mx-auto max-h-auto  object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/5.jpg" alt="Design Poster 2" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/6.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/7.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/8.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/9.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+ <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/10.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+     <div class="group relative aspect-[4/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/11.jpg" alt="Design Poster 3" 
+           class="group relative aspect-[4/4] mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+     <div class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+      <img src="images/12.jpg" alt="Design Poster 3" 
+           class="mx-auto max-h-auto object-cover transition-transform duration-500 group-hover:scale-105">
+           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+        <h4 class="text-white font-medium text-sm md:text-base translate-y-4 group-hover:translate-y-0 transition-transform duration-300"></h4>
+        <p class="text-gray-300 text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75"></p>
+      </div>
+    </div>
+    
+  </div>
+</div>                     
+</div>    
+ <!-- Logo Projects Section -->
+<div class="portfolio-item erp  mb-12" data-category="erp">    
+    <img src="images/all logos.jpg" alt="logos" class="w-full h-90 object-cover transition-transform duration-500 group-hover:scale-105 mb-10">
+  <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-4 p-4">
+     <button class="company-logo-btn group relative" data-target="company1-work">
+      <img src="images/Orna Logo Presentation-01.jpg" alt="Company 1 Logo" 
+           class="mx-auto max-h-auto object-contain max-h-50 p-2  hover:grayscale-0 transition-all duration-300">
+      <span class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></span>
+    </button>
+      <button class="company-logo-btn group relative" data-target="company2-work">
+        <img src="images/Meekoo Logo-02.jpg" alt="Company 2 Logo" 
+           class=" group relative aspect-[4/4] mx-auto max-h-auto object-contain max-h-50 p-2 hover:grayscale-0 transition-all duration-300">     
+      <span class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></span>
+    </button>
+     <button class="company-logo-btn group relative" data-target="company3-work">
+      <img src="images/oxive logo-01.jpg" alt="Company 3 Logo" 
+           class="mx-auto max-h-auto object-contain max-h-30 p-2  hover:grayscale-0 transition-all duration-300">
+      <span class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></span>
+    </button>
+     <button class="company-logo-btn group relative" data-target="company4-work">
+      <img src="images/Halix Logo-01.jpg" alt="Company 4 Logo" 
+           class=" mx-auto max-h-auto object-contain max-h-50 p-2  hover:grayscale-0 transition-all duration-300">
+      <span class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></span>
+    </button>   
+  </div>
+  <div id="company1-work" class="company-work hidden mt-8 p-6 bg-gray-50 rounded-lg">
+    <div class=" grid grid-cols-1 md:grid-cols-3 gap-4">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-02.jpg" alt="Orna 1" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-03.jpg" alt="orna 2" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-04.jpg" alt="Orna 3" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-05.jpg" alt="Orna 4" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-06.jpg" alt="Orna 5" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-07.jpg" alt="orna 6" class="rounded-lg shadow"> 
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-08.jpg" alt="Orna 7" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-09.jpg" alt="orna 8" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-10.jpg" alt="Orna 9" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-11.jpg" alt="Orna 10" class="rounded-lg shadow">
+      <img src="works/Logofolio/Orna/Orna Logo Presentation-12.jpg" alt="orna 11" class="rounded-lg shadow"> 
+    </div>
+  </div>
+  <div id="company2-work" class="company-work hidden mt-8 p-6 bg-gray-50 rounded-lg">
+     <div class="group relative aspect-[4/4] grid grid-cols-1 md:grid-cols-3 gap-4">   
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-01.jpg" alt="Meeko 1" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-03.jpg" alt="Meeko 2" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-04.jpg" alt="Meeko 3" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-05.jpg" alt="Meeko 4" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-06.jpg" alt="Meeko 5" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-07.jpg" alt="Meeko 6" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-08.jpg" alt="Meeko 7" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-09.jpg" alt="Meeko 8" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-10.jpg" alt="Meeko 9" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-11.jpg" alt="Meeko 10" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-12.jpg" alt="Meeko 11" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-13.jpg" alt="Meeko 12" class="rounded-lg shadow">
+      <img src="works/Logofolio/Meeko Industries/Meekoo Logo-14.jpg" alt="Meeko 13" class="rounded-lg shadow">
+    </div>
+  </div>
+  <div id="company3-work" class="company-work hidden mt-8 p-6 bg-gray-50 rounded-lg">
+    <div class="group relative aspect-[4/4] grid grid-cols-1 md:grid-cols-3 gap-4">
+      <img src="works/Logofolio/Oxive/Untitled-1-01.jpg" alt="Oxive 1" class="rounded-lg shadow">
+      <img src="works/Logofolio/Oxive/Untitled-1-02.jpg" alt="Oxive 2" class="rounded-lg shadow">
+      <img src="works/Logofolio/Oxive/Untitled-1-03.jpg" alt="Oxive 3" class="rounded-lg shadow">
+      <img src="works/Logofolio/Oxive/Untitled-1-04.jpg" alt="Oxive 4" class="rounded-lg shadow">
+      <img src="works/Logofolio/Oxive/Untitled-1-05.jpg" alt="Oxive 5" class="rounded-lg shadow">
+      <img src="works/Logofolio/Oxive/Untitled-1-06.jpg" alt="Oxive 6" class="rounded-lg shadow">
+</div>
+</div>
+<div id="company4-work" class="company-work hidden mt-8 p-6 bg-gray-50 rounded-lg">
+  <div class="group relative aspect-[4/4] grid grid-cols-1 md:grid-cols-3 gap-4">
+      <img src="works/Logofolio/Halix/Halix Logo-02.jpg" alt="Halix 1" class="rounded-lg shadow">
+      <img src="works/Logofolio/Halix/Halix Logo-03.jpg" alt="Halix 2" class="rounded-lg shadow">
+      <img src="works/Logofolio/Halix/Halix Logo-04.jpg" alt="Halix 3" class="rounded-lg shadow">
+      <img src="works/Logofolio/Halix/Halix Logo-05.jpg" alt="Halix 4" class="rounded-lg shadow">
+      <img src="works/Logofolio/Halix/Halix Logo-06.jpg" alt="Halix 5" class="rounded-lg shadow">
+</div>
+</div>
+</div>
+<div id="consult" class="portfolio-item consulting" data-category="consulting">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3  gap-4 p-4">
+    <div class="group relative  rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 1.jpg" alt="Brochure Page 1" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>   
+       <div class="group relative  rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 2.jpg" alt="Brochure Page 2" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>
+    
+    
+    <div class="group relative rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 3.jpg" alt="Brochure Page 3" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>
+        <div class="group relative  shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 4.jpg" alt="Brochure Page 4" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>
+     <div class="group relative  rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 6.jpg" alt="Brochure Page 4" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>
+     <div class="group relative  rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 h-80 overflow-hidden">
+      <img src="works/Brochure/page 7.jpg" alt="Brochure Page 4" 
+           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+    </div>
+    
+  </div>
+</div>      
+</div>
+ </div>
+</div>
+</section>              
+        <section id="contact" class="py-16 bg-black-to-br from-white-50 to-secondary/10 overflow-hidden">         
+       <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4">Contact Us</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto"></div><br>
+                <p class="text-white-600 max-w-2xl mx-auto">Get in touch with our team to discuss how we can help your business grow</p>
+               </div>            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <div class="bg-black-50 p-8 rounded-xl shadow-md">
+                        <h3 class="text-xl font-bold text-primary mb-6">Send us a message</h3>
+                 <form  id="contactForm" >
+    <div class="mb-6">
+        <label for="name" class="block text-white font-medium mb-2">Name</label>
+        <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required>
+    </div>
+    <div class="mb-6">
+        <div class="mb-6">
+        <label for="email" class="block text-white font-medium mb-2">Email Address</label>
+        <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required>
+        <p id="email-error" class="text-red-500 text-sm mt-1 hidden">Please enter a valid email address</p>
+        </div>
+    <div class="mb-6">
+        <label for="phone" class="block text-white font-medium mb-2">Phone Number</label>
+        <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" pattern="^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$" title="Format: +(123) 456-7890 or 123-456-7890" required>
+        <p id="phone-error" class="text-red-500 text-sm mt-1 hidden">Please enter a  valid phone number</p>
+</div>
+    </div>
+    <div class="mb-6">
+     <label for="service" class="block text-white font-medium mb-2">Select Service</label>
+     <select id="service" name="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black">
+                                    <option value="">Select a service</option>
+                                    <option value="Creative Design">Creative Design</option>
+                                    <option value="Interior Construction">Interior Construction</option>
+                                    <option value="ERP Solutions">ERP Solutions</option>
+                                    <option value="Business Consultancy">Business Consultancy</option>
+                                    <option value="IT Support">IT Support</option>
+                                    <option value="Travel & Tourism">Travel & Tourism</option>
+                                </select>
+</div>
+    <div class="mb-6">
+        <label for="message" class="block text-white font-medium mb-2">Your Message</label>
+        <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required></textarea>
+    </div>
+    <button type="submit" class="w-full bg-primary text-black py-3 px-6 rounded-lg font-bold hover:bg-accent transition duration-300">Send Message</button>
+</form>            
+    </div>
+    </div>
+    <div id="notification" class="fixed top-4 right-4 p-4 rounded-lg shadow-lg hidden">
+    <div class="flex items-center">
+        <span id="notification-message"></span>
+        <button onclick="document.getElementById('notification').classList.add('hidden')" 
+                class="ml-4 text-white hover:text-gray-200">
+            &times;
+        </button>
+    </div>
+</div>
+   
+                <div class="lg:w-1/2 mb-8 ">
+                    <div class="bg-black text-white-600 p-8 rounded-xl shadow-md h-full">
+                        <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+                        
+                        <div class="mb-8 ">
+                            <h4 class="font-bold text-secondary mb-3 ">Address</h4>
+                            <div class="flex items-start mb-4">
+                                <i class="fas fa-map-marker-alt mt-1 mr-4"></i>
+                                <p>41/2455, Sreekala Road, Vennala, Ernakulam, Kerala - 682028</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-8 ">
+                            <h4 class="font-bold text-secondary mb-3">Get In Touch</h4>
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-phone-alt mr-4"></i>
+                                <p>+91-9567855578</p>
+                            </div>
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-envelope mr-4"></i>
+                                <p>info@websosolutions.com</p>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-globe mr-4"></i>
+                                <p>www.websosolutions.com</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-secondary mb-3">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/profile.php?id=61573439291189" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/company/webso-smart-business-solutions" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://www.instagram.com/webso_smartsolutions?igsh=MWs4b2VzeHBlOG9kcg%3D%3D&utm_source=qr" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+    <div class="h-96 w-full">
+    <iframe
+        src="https://maps.google.com/maps?q=10.002285831708985,76.31602762131084&z=15&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</div> 
+     <footer class="bg-black text-white md:h-32 py-12">
+        <div class="container mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between gap-8">
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <div class="rounded-full bg-black text-primary flex items-center justify-center font-bold text-xl ">
+                            
+                        </div>
+                        <img src="images/webso logo offcl.svg" alt="Logo" class="h-12 w-auto me-8">
+                        
+                    </div>
+                    <p class="display-3 fw-bold mb-4 animate__animated animate__fadeInDown mb-4">Smart Business Solutions for your growth and success.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=61573439291189" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/webso-smart-business-solutions" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/webso_smartsolutions?igsh=MWs4b2VzeHBlOG9kcg%3D%3D&utm_source=qr" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <h4 class="text-xl font-bold mb-4 text-secondary">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-secondary transition duration-300">Home</a></li>
+                        <li><a href="index.html" class="hover:text-secondary transition duration-300">About Us</a></li>
+                        <li><a href="index.html" class="hover:text-secondary transition duration-300">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-secondary transition duration-300">Portfolio</a></li>
+                        <li><a href="index.html" class="hover:text-secondary transition duration-300">Why Choose Us</a></li>
+                        <li><a href="#contact" class="hover:text-secondary transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="md:w-1/3">
+                    <h4 class="text-xl font-bold mb-4 text-secondary">Our Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html#services" class="hover:text-secondary transition duration-300">Creative Design</a></li>
+                        <li><a href="index.html#services" class="hover:text-secondary transition duration-300">Interior Construction</a></li>
+                        <li><a href="index.html#services" class="hover:text-secondary transition duration-300">ERP Solutions</a></li>
+                        <li><a href="index.html#services" class="hover:text-secondary transition duration-300">Business Consultancy</a></li>
+                        <li><a href="index.html#services" class="hover:text-secondary transition duration-300">IT Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-black/20 mt-12 pt-8 text-center">
+                
+                <p>&copy; 2024 WEBSO Smart Business Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" 
+            class="fixed bottom-6 right-6 w-12 h-12 bg-primary hover:bg-blue-600 text-white rounded-full shadow-lg transition-all duration-300 hover:scale-110 z-50 flex items-center justify-center opacity-0 invisible">
+        <i class="fas fa-arrow-up text-lg"></i>
+    </button>
+    <style>
+
+
+.consult{
+  padding-left: 10px;
+}
+
+/* Simplified Animations */
+.portfolio-item {
+  opacity: 1;
+}
+
+.portfolio-filter:hover {
+  background-color: #1799d5;
+}
+
+/* Responsive Grid */
+@media (max-width: 768px) {
+  .columns-1, .columns-2 {
+    columns: 1;
+  }
+}
+  .company-logo-btn {
+    transition: transform 0.3s ease;
+  }
+  .company-logo-btn:hover {
+    transform: scale(1.05);
+  }
+  .company-logo-btn.active {
+    border: 2px solid #1799d5;
+  }
+  /* Mobile menu styles */
+@media (max-width: 767px) {
+  #mobile-menu {
+      position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.98);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        overflow: hidden;
+        transition: all 0.3s ease-out;
+        max-height: 0;
+        opacity: 0;
+    }
+  }
+
+  #mobile-menu:not(.hidden) {
+    max-height: 500px;
+    opacity: 1;
+    padding: 1rem 0;
+  }
+  .nav-link {
+  color: var(--light);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+ 
+
+  header {
+    position: relative;
+    z-index: 1000;
+  }
+ 
+#mobileNav {
+  opacity: 0;
+  transform: translateX(-100%);
+}
+
+#mobileNav.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+@media (max-width: 640px) {
+  /* Change from 3 columns to 2 on small screens */
+  .portfolio-item .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+  
+  /* Make images fill their containers */
+  .portfolio-item img {
+    width: 100%;
+    height: auto;
+  }
+  
+  /* Adjust filter buttons */
+  .flex.justify-center.mb-12 .inline-flex {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .portfolio-filter {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 640px) {
+  /* Stack logo buttons vertically */
+  .portfolio-item.erp .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+  
+  /* Adjust logo container */
+  .portfolio-item.erp img {
+    max-height: 200px;
+    margin-bottom: 1rem;
+  }
+}
+@media (max-width: 1024px) {
+  /* Stack contact form and info vertically */
+  .flex.flex-col.lg\:flex-row {
+    flex-direction: column;
+  }
+  
+  .lg\:w-1\/2 {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+  
+  /* Make form inputs full width */
+  .bg-black-50.p-8 input, 
+  .bg-black-50.p-8 textarea, 
+  .bg-black-50.p-8 select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Stack footer sections vertically */
+  .flex.flex-col.md\:flex-row {
+    flex-direction: column;
+  }
+  
+  .md\:w-1\/3 {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+  
+  /* Center align footer content */
+  .text-center {
+    text-align: center;
+  }
+  
+  .flex.justify-center {
+    justify-content: center;
+  }
+}
+    @media (max-width: 767px) {
+       
+        .brochureSwiper {
+            padding: 0 8px; 
+            margin: 0 -8px; 
+        }
+        
+        .brochureSwiper .swiper-slide {
+            width: 90%; 
+            margin-right: 8px; 
+        }
+  
+        .brochureSwiper .swiper-button-next,
+        .brochureSwiper .swiper-button-prev {
+            width: 30px;
+            height: 30px;
+            background-size: 15px 15px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        #consult {
+            padding-bottom: 1rem; 
+        }
+    }
+    footer {
+        padding-top: 2rem;
+    }
+     /* Mobile menu styles */
+@media (max-width: 767px) {
+   #mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(18, 18, 18, 0.98);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    max-height: 0;
+  }
+
+    #mobile-menu:not(.hidden) {
+        max-height: 500px;
+        padding: 1rem 0;
+    }
+
+    #mobile-menu a {
+        display: block;
+        padding: 0.75rem 1.5rem;
+        color: white !important;
+    }
+
+    header {
+        position: relative;
+        z-index: 1000;
+    }
+    
+    /* Make sure menu stays on top of other content */
+    #mobile-menu {
+        z-index: 1001;
+    }
+    
+    /* Menu toggle button styling */
+    #menu-toggle {
+        background: transparent;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        outline: none;
+    }
+} 
+.portfolio-item-inner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item-inner:hover .portfolio-overlay {
+  transform: translateY(0);
+}
+
+.view-project {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #1799d5;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
+</style>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData();
+    formData.append('entry.708437743', document.querySelector('[name="name"]').value);
+    formData.append('entry.', document.querySelector('[name="email"]').value);
+    formData.append('entry.502023501 ', document.querySelector('[name="phone"]').value);    
+    
+    // Get the selected service text (important for multiple choice)
+    const serviceSelect = document.querySelector('[name="service"]');
+    const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+    formData.append('entry708437743', serviceText);
+    
+    formData.append('entry.230820443', document.querySelector('[name="message"]').value);
+    
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSf0Q8ysjHKUSfqOKmgUxaiUHiDm1l3YsFfDI_7RPg7tt-C05A/viewform', {
+        method: 'POST',
+        body: formData,
+        mode: 'no-cors'
+    })
+    .then(() => {
+        alert('Form submitted successfully!');
+        this.reset();
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        alert('Error submitting form. Check console for details.');
+    });
+});
+document.addEventListener('DOMContentLoaded', function() {
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+        // Initially hide the mobile menu
+    mobileMenu.classList.add('hidden');
+        // Toggle mobile menu
+    menuToggle.addEventListener('click', function() {
+        mobileMenu.classList.toggle('hidden');
+         // Change icon from bars to X and vice versa
+        const icon = menuToggle.querySelector('i');
+        if (mobileMenu.classList.contains('hidden')) {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        } else {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        }
+    });
+    
+    // Close mobile menu when clicking on a link
+    const navLinks = mobileMenu.querySelectorAll('a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            const icon = menuToggle.querySelector('i');
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        });
+    });
+});    
+    // Portfolio filtering functionality
+    const filterButtons = document.querySelectorAll('.portfolio-filter');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    if (filterButtons.length && portfolioItems.length) {
+        // Set "All Works" as active by default
+        document.querySelector('[data-filter="all"]').classList.add('bg-primary');
+        document.querySelector('[data-filter="all"]').classList.remove('bg-gray-800');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Update active button styling
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-primary');
+                    btn.classList.add('bg-gray-800');
+                });
+                this.classList.remove('bg-gray-800');
+                this.classList.add('bg-primary');
+
+                // Get filter value
+                const filterValue = this.getAttribute('data-filter');
+
+                // Filter items
+                portfolioItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    
+                    if (filterValue === 'all') {
+                        // Show all items when "All Works" is selected
+                        item.style.display = 'block';
+                    } else if (category === filterValue) {
+                        // Show items matching the selected filter
+                        item.style.display = 'block';
+                    } else {
+                        // Hide other items
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Initialize - show all items
+        portfolioItems.forEach(item => {
+            item.style.display = 'block';
+        });
+    }
+
+    // Company logo work toggles
+    const companyLogoButtons = document.querySelectorAll('.company-logo-btn');
+    if (companyLogoButtons.length) {
+        companyLogoButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const targetId = this.getAttribute('data-target');
+                const targetWork = document.getElementById(targetId);
+                const wasActive = this.classList.contains('active');
+
+                // Reset all
+                document.querySelectorAll('.company-work').forEach(w => w.classList.add('hidden'));
+                document.querySelectorAll('.company-logo-btn').forEach(b => b.classList.remove('active'));
+
+                // Toggle clicked one if it wasn't active
+                if (!wasActive) {
+                    targetWork.classList.remove('hidden');
+                    this.classList.add('active');
+                }
+            });
+        });
+    }
+// Mobile menu toggle
+document.getElementById('menu-toggle').addEventListener('click', function () {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+});
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+});
+
+// Scroll to top button functionality
+const scrollToTopBtn = document.getElementById('scrollToTop');
+
+window.addEventListener('scroll', () => {
+    if (window.pageYOffset > 300) {
+        scrollToTopBtn.classList.remove('opacity-0', 'invisible');
+        scrollToTopBtn.classList.add('opacity-100', 'visible');
+    } else {
+        scrollToTopBtn.classList.add('opacity-0', 'invisible');
+        scrollToTopBtn.classList.remove('opacity-100', 'visible');
+    }
+});
+
+scrollToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
+
+</script>
+   
+</body>
+</html>

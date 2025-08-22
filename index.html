@@ -1,0 +1,678 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBSO - Smart Business Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/webso logo COLOR SVG (1).svg" type="image/x-icon" />
+    <script src="loading.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: {
+                    colors: {
+                        primary: '#1799d5', 
+                        secondary: '#1799d5', 
+                        accent: '#1799d5', 
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+<body class="font-poppins bg-black text-white-600">
+    <div id="loading-page" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #000; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+        <div style="text-align: center;">
+             <img src="images/webso logo COLOR SVG (1).svg" alt="WEBSO" style="width: 120px; margin-bottom: 20px; animation: pulse 2s infinite;">
+    <div class="wave">
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+</div>
+</div>
+    <header class="sticky top-0 z-50 bg-black shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center">
+            <img src="images/webso logo offcl.svg" alt="WEBSO Logo" class="h-11 w-auto me-3">
+            </div>
+            <button id="menu-toggle" class="md:hidden text-white p-4">
+                  ☰
+               </button>
+        
+
+        <nav class="hidden md:flex space-x-9">
+                <a href="#Home" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Home</a>
+            <a href="#about" class="nav-link text-white hover:text-secondary font-medium transition duration-300">About</a>
+            <a href="#services" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Services</a>
+            <a href="portfolio.html" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Portfolio</a>
+            <a href="#why-us" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Why Us</a>
+            <a href="#contact" class="nav-link text-white hover:text-secondary font-medium transition duration-300">Contact</a>
+            
+        </nav>
+    </div>
+    <!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden bg-gray-900 w-full transition-all duration-300 ease-in-out">
+  <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+    <a href="#Home" class="text-white hover:text-secondary py-2 transition duration-300 border-b border-gray-700">Home</a>
+    <a href="#about" class="text-white hover:text-secondary py-2 transition duration-300 border-b border-gray-700">About</a>
+    <a href="portfolio.html" class="text-white hover:text-secondary font-medium transition duration-300">Portfolio</a>
+    <a href="#services" class="text-white hover:text-secondary py-2 transition duration-300 border-b border-gray-700">Services</a>
+    <a href="#why-us" class="text-white hover:text-secondary py-2 transition duration-300 border-b border-gray-700">Why Us</a>
+    <a href="#contact" class="text-white hover:text-secondary py-2 transition duration-300">Contact</a>
+  </div>
+</div>
+   
+</header> 
+<section id="Home" class="py-4 md:py-18">   
+   <div class="relative min-h-[50vh] md:min-h-screen flex items-center justify-center md:justify-end px-4 md:px-3">
+    <div class="absolute inset-0 -z-20">
+        <img src="images/banner 1.jpg" alt="Background" class="w-full h-full object-cover" />
+    </div>
+    <div class="absolute inset-0 bg-black/50 -z-10"></div>
+    <div class="container mx-auto text-center md:text-right max-w-2xl md:mr-20 px-4 md:px-0">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 md:mb-6 text-white animate-fade-in-up">
+            <span class="text-primary animate-float">Smart</span>
+            <span class="text-white"> Business Solutions</span>
+        </h1>
+        <p class="text-base sm:text-lg md:text-xl text-gray-300 mb-8 md:mb-10 mx-auto animate-fade-in-up animate-delay-200 leading-relaxed max-w-md md:max-w-none">
+            Elevating your brand, optimizing operations, and enhancing customer experience through 
+            <span class="text-primary font-medium">integrated solutions</span>.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center md:justify-end gap-3 sm:gap-4 animate-fade-in-up animate-delay-400">
+            <a href="#contact" class="relative px-5 py-2.5 sm:px-6 sm:py-3 bg-primary text-white font-bold rounded-full overflow-hidden hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-primary/30 active:scale-95 text-sm sm:text-base">
+                <span>Get Started</span>
+                <span class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity duration-300 rounded-full"></span>
+            </a>       
+            <a href="#services" class="relative px-5 py-2.5 sm:px-6 sm:py-3 border-2 border-primary text-white font-bold rounded-full overflow-hidden group transition-all duration-300 hover:bg-primary/10 text-sm sm:text-base">
+                <span class="relative z-10">Our Services</span>
+                <span class="absolute inset-0 bg-primary/5 group-hover:bg-primary/20 transition-all duration-300"></span>
+            </a>
+        </div>      
+    </div>
+</section>
+     
+<div class="absolute bottom-4 md:bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer hidden sm:block" onclick="scrollToNextSection()">
+    <i class="fa-solid fa-angle-down text-2xl md:text-4xl text-white/80 hover:text-white transition-colors"></i>
+</div>
+</section>
+<script>
+function scrollToNextSection() {
+  const nextSection = document.querySelector('#about'); 
+  nextSection.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+    <section id="about" class="py-16 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-3xl font-bold text-primary mb-4">Company Overview</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 animate-slide-in-left">
+                    <img src="images/Company Overview.jpg" alt="Business Team" class="rounded-lg shadow-xl w-full h-auto hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="lg:w-1/2 animate-slide-in-right">
+                    <h3 class="text-2xl font-bold text-primary mb-4">Empowering Businesses Through Innovation</h3>
+                    <p class="text-white-600 mb-8">At WEBSO, we specialize in providing comprehensive, end-to-end business solutions designed to elevate your brand, optimize operations, and enhance customer experience. Our multidisciplinary expertise spans Creative Design, Digital Marketing, Interior Construction, ERP Solutions, Business Consultancy, IT Support, and Travel & Tourism services.</p>
+                    <p class="text-white-600 mb-6">Our mission is to empower businesses by integrating creativity, technology, and strategic insights to drive growth and success.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center animate-fade-in-up animate-delay-200 hover:scale-105 transition-transform duration-300">
+                            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white mr-3 hover:bg-primary transition-colors duration-300">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-medium">Innovative Solutions</span>
+                        </div>
+                        <div class="flex items-center animate-fade-in-up animate-delay-400 hover:scale-105 transition-transform duration-300">
+                            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white mr-3 hover:bg-primary transition-colors duration-300">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-medium">Expert Team</span>
+                        </div>
+                        <div class="flex items-center animate-fade-in-up animate-delay-600 hover:scale-105 transition-transform duration-300">
+                            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white mr-3 hover:bg-primary transition-colors duration-300">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-medium">Customer Focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4">Our Services</h2> 
+                  <div class="w-20 h-1 bg-secondary mx-auto"></div><br>
+                <p class="text-white-600 max-w-2xl mx-auto">Comprehensive solutions tailored to meet your business needs</p>
+              
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/digital marketing.svg" alt="Creative Design" style="width: 100px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Creative Design & Digital Marketing</h3>
+                        <p class="text-white-600 mb-4">We craft compelling visual identities and execute dynamic digital marketing campaigns that resonate with your target audience.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Brand Identity & Logo Design</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Short Video Creation for Social Media</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Website Design & Development</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Social Media Marketing & Management</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/interior.svg" alt="Interior Construction" style="width: 90px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Interior Construction Services</h3>
+                        <p class="text-white-600 mb-4">Transform your commercial and residential spaces with our expert interior construction solutions, combining aesthetics and functionality.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Space Planning</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Renovation & Fit-Out Services</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Project Management & Execution</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/erp.svg" alt="ERP Solutions" style="width: 80px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">ERP Solution (Powered by SiSBooks)</h3>
+                        <p class="text-white-600 mb-4">Optimize your business operations with our robust ERP software, tailored to streamline workflows and improve efficiency.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Financial Management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Inventory & Supply Chain Control</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Manufacturing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>CRM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/Business Consultancy.svg" alt="Business Consultancy" style="width: 100px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Business Consultancy Services</h3>
+                        <p class="text-white-600 mb-4">Gain a competitive edge with our strategic consulting services designed to improve business processes, increase profitability, and support sustainable growth.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Market Research & Feasibility Studies</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Business Process Re-engineering</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Financial Planning & Analysis</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/it.svg" alt="IT Support" style="width: 80px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">IT Hardware Support & Services</h3>
+                        <p class="text-white-600 mb-4">Keep your IT infrastructure reliable and up-to-date with our comprehensive hardware support and maintenance solutions.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Hardware Installation & Configuration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Preventive Maintenance & Repairs</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Network Setup & Troubleshooting</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-black rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-black-to-r from-primary to-accent flex items-center justify-center">
+                        <img src="images/Travel.svg" alt="Travel & Tourism" style="width: 100px; height: auto; float: left; margin-right: 200px;">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Travel & Tourism</h3>
+                        <p class="text-white-600 mb-4">Experience seamless travel planning and management with our personalized travel and tourism services tailored to both corporate and leisure clients.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Customized Travel Packages</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                <span>Corporate Travel Management</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="why-us" class="py-16 bg-black-to-br from-white/50 to-secondary/10 overflow-hidden">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12 animate-fade-in-up">
+            <h2 class="text-3xl font-bold text-primary mb-4">Why Choose Us?</h2>
+            <div class="w-20 h-1 bg-secondary mx-auto"></div>
+        </div>
+        <div class="relative overflow-hidden animate-fade-in-up animate-delay-200">
+            <div class="flex pb-8 animate-infinite-scroll whitespace-nowrap">
+                <!-- Card 1 -->
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/integrated solutions.jpg" alt="Integrated Solutions" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Integrated Solutions</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">From creative marketing to IT support, we offer a one-stop solution.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/experienced professionals.jpg" alt="Experienced Professionals" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Experienced Professionals</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">Our team comprises industry experts delivering exceptional results.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/customer centric approach.jpg" alt="Customer-Centric Approach" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Customer-Centric Approach</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">We tailor services to meet your unique requirements.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/technology driven.jpg" alt="Technology-Driven" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Technology-Driven</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">Leveraging latest technologies for efficiency and innovation.</p>
+                </div>
+                
+              
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/time saving.jpg" alt="Time Saving" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Time Saving</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">We value your time and deliver efficiently.</p>
+                </div>                             
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/integrated solutions.jpg" alt="Integrated Solutions" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Integrated Solutions</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">From creative marketing to IT support, we offer a one-stop solution.</p>
+                </div>
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/experienced professionals.jpg" alt="Experienced Professionals" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Experienced Professionals</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">Our team comprises industry experts delivering exceptional results.</p>
+                </div>
+                
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/customer centric approach.jpg" alt="Customer-Centric Approach" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Customer-Centric Approach</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">We tailor services to meet your unique requirements.</p>
+                </div>
+                
+              
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/technology driven.jpg" alt="Technology-Driven" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Technology-Driven</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">Leveraging latest technologies for efficiency and innovation.</p>
+                </div>               
+              
+                <div class="inline-flex flex-col items-center w-72 bg-black p-6 rounded-lg shadow-md mx-4 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 transform-gpu">
+                    <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mb-4 overflow-hidden transition-all duration-500 hover:rotate-[15deg]">
+                        <img src="images/time saving.jpg" alt="Time Saving" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2 text-center">Time Saving</h3>
+                    <p class="text-gray-300 text-center whitespace-normal">We value your time and deliver efficiently.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <section id="contact" class="py-16 bg-black-to-br from-white-50 to-secondary/10 overflow-hidden">         
+       <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4">Contact Us</h2>
+                    <div class="w-20 h-1 bg-secondary mx-auto"></div><br>
+                <p class="text-white-600 max-w-2xl mx-auto">Get in touch with our team to discuss how we can help your business grow</p>
+             
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <div class="bg-black-50 p-8 rounded-xl shadow-md">
+                        <h3 class="text-xl font-bold text-primary mb-6">Send us a message</h3>
+                 <form id="contactForm">
+    <div class="mb-6">
+        <label for="name" class="block text-white font-medium mb-2">Name</label>
+        <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required>
+    </div>
+    <div class="mb-6">
+        <div class="mb-6">
+        <label for="email" class="block text-white font-medium mb-2">Email Address</label>
+        <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required>
+        <p id="email-error" class="text-red-500 text-sm mt-1 hidden">Please enter a valid email address</p>
+        </div>
+    <div class="mb-6">
+        <label for="phone" class="block text-white font-medium mb-2">Phone Number</label>
+        <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" pattern="^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$" title="Format: +(123) 456-7890 or 123-456-7890" required>
+        <p id="phone-error" class="text-red-500 text-sm mt-1 hidden">Please enter a  valid phone number</p>
+</div>
+    </div>
+    <div class="mb-6">
+     <label for="service" class="block text-white font-medium mb-2">Select Service</label>
+     <select id="service" name="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black">
+                                    <option value="">Select a service</option>
+                                    <option value="Creative Design">Creative Design</option>
+                                    <option value="Interior Construction">Interior Construction</option>
+                                    <option value="ERP Solutions">ERP Solutions</option>
+                                    <option value="Business Consultancy">Business Consultancy</option>
+                                    <option value="IT Support">IT Support</option>
+                                    <option value="Travel & Tourism">Travel & Tourism</option>
+                                </select>
+</div>
+    <div class="mb-6">
+        <label for="message" class="block text-white font-medium mb-2">Message</label>
+        <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent text-black" required></textarea>
+    </div>
+    <button type="submit" class="w-full bg-primary text-black py-3 px-6 rounded-lg font-bold hover:bg-accent transition duration-300">Send Message</button>
+</form>       
+               
+    </div>
+    </div>
+    <div id="notification" class="fixed top-4 right-4 p-4 rounded-lg shadow-lg hidden">
+    <div class="flex items-center">
+        <span id="notification-message"></span>
+        <button onclick="document.getElementById('notification').classList.add('hidden')" 
+                class="ml-4 text-white hover:text-gray-200">
+            &times;
+        </button>
+    </div>
+</div>
+                <div class="lg:w-1/2">
+                    <div class="bg-black text-white-600 p-8 rounded-xl shadow-md h-full">
+                        <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+                        
+                        <div class="mb-8">
+                            <h4 class="font-bold text-secondary mb-3">Address</h4>
+                            <div class="flex items-start mb-4">
+                                <i class="fas fa-map-marker-alt mt-1 mr-4"></i>
+                                <p>41/2455, Sreekala Road, Vennala, Ernakulam, Kerala - 682028</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-8">
+                            <h4 class="font-bold text-secondary mb-3">Get In Touch</h4>
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-phone-alt mr-4"></i>
+                                <p>+91-9567855578</p>
+                            </div>
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-envelope mr-4"></i>
+                                <p>info@websosolutions.com</p>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-globe mr-4"></i>
+                                <p>www.websosolutions.com</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-secondary mb-3">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/profile.php?id=61573439291189" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/company/webso-smart-business-solutions" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://www.instagram.com/webso_smartsolutions?igsh=MWs4b2VzeHBlOG9kcg%3D%3D&utm_source=qr" class="w-10 h-10 rounded-full bg-black text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="h-96 w-full">
+    <iframe
+        src="https://maps.google.com/maps?q=10.002285831708985,76.31602762131084&z=15&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</div>
+    <footer class="bg-black text-white md:h-32 py-12">
+        <div class="container mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between gap-8">
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <div class="rounded-full bg-black text-primary flex items-center justify-center font-bold text-xl ">
+                            
+                        </div>
+                        <img src="images/webso logo offcl.svg" alt="Logo" class="h-12 w-auto me-8">
+                        
+                    </div>
+                    <p class="display-3 fw-bold mb-4 animate__animated animate__fadeInDown mb-4">Smart Business Solutions for your growth and success.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=61573439291189" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/webso-smart-business-solutions" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/webso_smartsolutions?igsh=MWs4b2VzeHBlOG9kcg%3D%3D&utm_source=qr" class="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center hover:bg-secondary transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <h4 class="text-xl font-bold mb-4 text-secondary">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#Home" class="hover:text-secondary transition duration-300">Home</a></li>
+                        <li><a href="#about" class="hover:text-secondary transition duration-300">About Us</a></li>
+                        <li><a href="#services" class="hover:text-secondary transition duration-300">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-secondary transition duration-300">Portfolio</a></li>
+                        <li><a href="#why-us" class="hover:text-secondary transition duration-300">Why Choose Us</a></li>
+                        <li><a href="#contact" class="hover:text-secondary transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="md:w-1/3">
+                    <h4 class="text-xl font-bold mb-4 text-secondary">Our Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-secondary transition duration-300">Creative Design</a></li>
+                        <li><a href="#" class="hover:text-secondary transition duration-300">Interior Construction</a></li>
+                        <li><a href="#" class="hover:text-secondary transition duration-300">ERP Solutions</a></li>
+                        <li><a href="#" class="hover:text-secondary transition duration-300">Business Consultancy</a></li>
+                        <li><a href="#" class="hover:text-secondary transition duration-300">IT Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-black/20 mt-12 pt-8 text-center">
+                
+                <p>&copy; 2024 WEBSO Smart Business Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+ 
+    <button id="scrollToTop" 
+       class="fixed bottom-6 right-6 w-16 h-16 bg-blue-500 hover:bg-blue-600 text-white rounded-full shadow-lg transition-all duration-300 hover:scale-110 z-50 flex items-center justify-center ">
+       <i class="fas fa-arrow-up text-lg"></i>
+    </button> 
+      
+      
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+       
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.animate-fade-in-up, .animate-slide-in-left, .animate-slide-in-right');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                observer.observe(el);
+            });
+            
+            // Contact form submission - moved inside DOMContentLoaded
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const formData = new FormData();
+                    formData.append('entry.833218151', document.querySelector('[name="name"]').value);
+                    formData.append('entry.2036943086', document.querySelector('[name="email"]').value);
+                    formData.append('entry.502023501', document.querySelector('[name="phone"]').value);    
+                    
+                    // Get the selected service text
+                    const serviceSelect = document.querySelector('[name="service"]');
+                    const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+                    formData.append('entry.708437743', serviceText);
+                    
+                    formData.append('entry.230820443', document.querySelector('[name="message"]').value);
+                    
+                    fetch('https://docs.google.com/forms/d/e/1FAIpQLSf0Q8ysjHKUSfqOKmgUxaiUHiDm1l3YsFfDI_7RPg7tt-C05A/formResponse', {
+                        method: 'POST',
+                        body: formData,
+                        mode: 'no-cors'
+                    })
+                    .then(() => {
+                        alert('Form submitted successfully!');
+                        this.reset();
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        alert('Error submitting form. Check console for details.');
+                    });
+                });
+            }
+        });
+        
+        // Scroll to top button functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.remove('opacity-0', 'invisible');
+                scrollToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                scrollToTopBtn.classList.add('opacity-0', 'invisible');
+                scrollToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', () => {
+            document.getElementById('Home').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+        
+        // Hide mobile scroll indicator after animation starts
+        setTimeout(() => {
+            const scrollIndicator = document.querySelector('.md\\:hidden');
+            if (scrollIndicator) {
+                scrollIndicator.style.display = 'none';
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
